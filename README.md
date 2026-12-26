@@ -10,6 +10,8 @@ Splitpaper is a menu bar app for macOS. It plays a video on your lock screen and
 
 I built it because the wallpaper app I was using insisted on animating both.
 
+**[Download Splitpaper 1.0](https://github.com/dimitokratisman/splitpaper-app/releases/latest/download/Splitpaper.dmg)** (2.5 MB, Apple silicon, macOS 26 or later)
+
 ## Live to still
 
 When you unlock, the video doesn't cut to a picture. It slows down over about 5.5 seconds until the desktop is still, then picks up again when you lock.
@@ -31,7 +33,12 @@ When you unlock, the video doesn't cut to a picture. It slows down over about 5.
 
 ![The Splitpaper settings window](3-settings.png)
 
-## Installer
+## Install
+
+1. Open `Splitpaper.dmg`.
+2. Drag Splitpaper onto Applications, or double-click it and it installs itself.
+3. macOS blocks it the first time, because the app isn't signed with a paid Apple developer account. Go to **System Settings > Privacy & Security** and click **Open Anyway**.
+4. Splitpaper appears in your menu bar. Choose a video and you're set.
 
 ![The installer window, with Splitpaper next to the Applications folder](4-installer.png)
 
@@ -43,6 +50,14 @@ When you unlock, the video doesn't cut to a picture. It slows down over about 5.
 
 - A Mac with Apple silicon
 - macOS 26 or later
+
+macOS has no official way to do this, so Splitpaper edits its wallpaper settings directly. A macOS update could break it.
+
+## Uninstall
+
+1. In Splitpaper, click **Remove** under Lock screen. This brings back the wallpaper you had before.
+2. Quit Splitpaper from the menu bar.
+3. Move it from Applications to the Trash.
 
 ---
 
