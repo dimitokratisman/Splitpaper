@@ -2,6 +2,12 @@
   <img src="1-hero.png" alt="Splitpaper: a sunset desktop on the left, a rainy lock screen on the right">
 </p>
 
+<p align="center">
+  <a href="https://github.com/dimitokratisman/splitpaper-app/releases/latest/download/Splitpaper.dmg"><img src="download.png" width="340" alt="Download Splitpaper for Mac"></a>
+  <br>
+  Version 1.0 · 2.5 MB · Apple silicon · macOS 26 or later
+</p>
+
 # Splitpaper
 
 **Still desktop. Live lock screen.**
@@ -9,8 +15,6 @@
 Splitpaper is a menu bar app for macOS. It plays a video on your lock screen and keeps your desktop still, instead of making both live or neither.
 
 I built it because the wallpaper app I was using insisted on animating both.
-
-**[Download Splitpaper 1.0](https://github.com/dimitokratisman/splitpaper-app/releases/latest/download/Splitpaper.dmg)** (2.5 MB, Apple silicon, macOS 26 or later)
 
 ## Live to still
 
