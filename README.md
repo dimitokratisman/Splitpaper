@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dimitokratisman/splitpaper-app/releases/latest/download/Splitpaper.dmg"><img src="download.png" width="340" alt="Download Splitpaper for Mac"></a>
+  <a href="https://github.com/dimitokratisman/Splitpaper/releases/latest/download/Splitpaper.dmg"><img src="download.png" width="340" alt="Download Splitpaper for Mac"></a>
   <br>
   Version 1.0 · 2.5 MB · Apple silicon · macOS 26 or later
 </p>
