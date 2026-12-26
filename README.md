@@ -16,9 +16,9 @@ I built it because the wallpaper app I was using insisted on animating both.
 
 When you unlock, the video doesn't cut to a picture. It slows down over about 5.5 seconds until the desktop is still, then picks up again when you lock.
 
-[![The lock screen video easing to a stop after unlocking, then starting again](preview.webp)](splitpaper-live-to-still.mp4)
+[![The lock screen video easing to a stop after unlocking, then starting again](preview.webp)](splitpaper-live-to-still.mp4?raw=true)
 
-[Watch the full video with sound](splitpaper-live-to-still.mp4) (20 seconds)
+[Download the full video with sound](splitpaper-live-to-still.mp4?raw=true) (20 seconds, 20 MB)
 
 ![Three steps of unlocking, with a curve showing the video slowing to a stop](2-live-to-still.png)
 
